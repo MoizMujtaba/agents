@@ -1,2 +1,5 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+My name is Moiz Mujtaba. I'm a Principal Product Manager specializing in Platform & Payments with 14+ years of experience in fintech and digital product development. I'm currently based in Oakville, Ontario, Canada.
+
+I'm a strategic product leader passionate about leveraging technology to create impactful solutions. My expertise spans payment processing, FX risk management, and cross-border payments across 17 global markets. Throughout my career, I've achieved significant milestones including launching an LLM-powered travel app generating 1700 experiences within 90 days, managing a $154M revenue portfolio, developing FX Hedging Pro which generated $4.5M revenue in its first year, and boosting customer lifetime value for 300 SME clients.
+
+I'm committed to continuous learning and staying at the forefront of machine learning innovations, particularly in Generative AI. I'm always eager to connect with fellow professionals to exchange ideas and explore collaborative opportunities in fintech, product management, and AI applications in finance.
